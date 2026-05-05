@@ -24,7 +24,7 @@ name_of_images = []
 
 # Lấy đường dẫn của các ảnh từ 3 thư mục
 for i in range(1, 4):
-    path_of_images = f"/kaggle/input/skin-cancer/imgs_part_{i}/imgs_part_{i}"
+    path_of_images = f"/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/imgs_part_{i}/imgs_part_{i}"
     images = os.listdir(path_of_images)
     name_of_images.extend(images)
     list_of_images.extend([os.path.join(path_of_images, img) for img in images])
